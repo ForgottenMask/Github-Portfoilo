@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="nav-brand">My Portfolio</div>
+      <button class="hamburger" aria-label="Toggle menu">&#9776;</button>
+      <ul class="nav-menu">
+        <li class="nav-item dropdown">
+          <a href="#">Web Designs</a>
+          <ul class="dropdown-menu" id="web-design-menu">
+            <!-- Project items injected here -->
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a href="#">3D Environments</a>
+          <ul class="dropdown-menu" id="env-art-menu"></ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a href="#">3D Assets/Models</a>
+          <ul class="dropdown-menu" id="assets-menu"></ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a href="#">Game Projects</a>
+          <ul class="dropdown-menu" id="games-menu"></ul>
+        </li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section id="gallery" class="gallery">
+      <!-- Thumbnails for selected subject injected here -->
+    </section>
+  </main>
+
+  <!-- Modal for project details -->
+  <div id="project-modal" class="modal">
+    <div class="modal-content">
+      <span class="close-modal">&times;</span>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Modal for videos -->
+  <div id="video-modal" class="modal">
+    <div class="modal-content video-modal-content">
+      <span class="close-video-modal">&times;</span>
+      <video id="modal-video" controls></video>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
